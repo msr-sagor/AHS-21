@@ -40,7 +40,7 @@
     }
   ],
 
- "resultUrl": "http://localhost:8080/finally%20results.html",
+ "resultUrl": "https://results-lilac.vercel.app/",
 
   "headmistress": {
     "name": "ফরিদা পারভীন",
