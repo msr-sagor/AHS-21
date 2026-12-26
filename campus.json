@@ -118,7 +118,7 @@
       "photo": "https://emis.gov.bd/EMIS/upload/HRM/EmpCollRegisImage/00028/00028617_ifgj5z62dropi.jpg"
     },
     {
-      "name": "শিক্ষকের নাম",
+      "name": "শান্তেজা খানম",
       "role": "সহকারী শিক্ষক",
       "subject": "বিষয়",
       "qualification": "শিক্ষাগত যোগ্যতা",
@@ -126,12 +126,75 @@
       "photo": "https://example.com/images/teacher-2.jpg"
     },
 {
-      "name": "শিক্ষকের নাম",
+      "name": "শারমিন বেগম",
       "role": "সহকারী শিক্ষক",
-      "subject": "বিষয়",
+      "subject": "শরীরচর্চা শিক্ষক",
       "qualification": "শিক্ষাগত যোগ্যতা",
       "phone": "",
       "photo": "https://example.com/images/teacher-2.jpg"
+    },
+{
+      "name": "মোহাম্মদ মিস্টার আলী",
+      "role": "সহকারী শিক্ষক",
+      "subject": "কৃষি",
+      "qualification": "শিক্ষাগত যোগ্যতা",
+      "phone": "",
+      "photo": "https://example.com/images/teacher-2.jpg"
+    },
+{
+      "name": " চিত্রা নাগ",
+      "role": "সহকারী শিক্ষক",
+      "subject": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "qualification": "শিক্ষাগত যোগ্যতা",
+      "phone": "",
+      "photo": "https://emis.gov.bd/EMIS/upload/HRM/EmpCollRegisImage/00028/00028459_ugoh2vh464tz2.jpg"
+    },
+{
+      "name": "মোহাম্মদ আকবর আলী",
+      "role": "সহকারী শিক্ষক",
+      "subject": "গ্ৰন্থাগার ও তথ্য বিজ্ঞান",
+      "qualification": "শিক্ষাগত যোগ্যতা",
+      "phone": "",
+      "photo": "https://emis.gov.bd/EMIS/upload/HRM/UserImage/00016/00016380_c2w3pxijk6iqi.jpg"
+    },
+{
+      "name": "মোহাম্মদ হায়দর আলী",
+      "role": "সহকারী শিক্ষক",
+      "subject": "বিজ্ঞান",
+      "qualification": "শিক্ষাগত যোগ্যতা",
+      "phone": "",
+      "photo": "https://emis.gov.bd/EMIS/upload/HRM/EmpCollRegisImage/00028/00028084_x7oadagt7ccyu.jpg"
+    },
+{
+      "name": "মোহাম্মদ রেজা করিম",
+      "role": "সহকারী শিক্ষক",
+      "subject": "গনিত",
+      "qualification": "শিক্ষাগত যোগ্যতা",
+      "phone": "",
+      "photo": "https://example.com/images/teacher-2.jpg"
+    },
+{
+      "name": "জেবুন্নাহার পপি",
+      "role": "সহকারী শিক্ষক",
+      "subject": "ইংরেজি",
+      "qualification": "শিক্ষাগত যোগ্যতা",
+      "phone": "",
+      "photo": "https://emis.gov.bd/EMIS/upload/HRM/EmpCollRegisImage/00028/00028364_5d5k4g3iwy4e4.jpg"
+    },{
+      "name": "সালমা আক্তার",
+      "role": "সহকারী শিক্ষক",
+      "subject": "সমাজ বিজ্ঞান",
+      "qualification": "শিক্ষাগত যোগ্যতা",
+      "phone": "",
+      "photo": "https://emis.gov.bd/EMIS/upload/HRM/EmpCollRegisImage/00028/00028722_3ivklrbpyogx2.jpg"
+    },
+{
+      "name": "আব্দুল্লাহ আল নোমান",
+      "role": "সহকারী শিক্ষক",
+      "subject": "জীব বিজ্ঞান",
+      "qualification": "শিক্ষাগত যোগ্যতা",
+      "phone": "",
+      "photo": "https://emis.gov.bd/EMIS/upload/HRM/EmpCollRegisImage/00320/00320071_ml7yupab7vhcw.jpg"
     },
 {
       "name": "শিক্ষকের নাম",
